@@ -9,11 +9,13 @@ This is a Telegram CAPTCHA bot built with TypeScript that requires users to solv
 ## Key Commands
 
 ### Development
+
 - `npm start` - Run the bot in production mode using tsx
 - `npm run dev` - Run with file watching for development
 - `npm run build` - Compile TypeScript to JavaScript (outputs to ./dist)
 
 ### Database Management
+
 - `npm run db:push` - Apply schema changes to the database
 - `npm run db:generate` - Generate SQL migrations from schema changes
 

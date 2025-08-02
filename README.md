@@ -11,7 +11,7 @@ A Telegram bot that requires users to complete a CAPTCHA verification before the
 
 ## Prerequisites
 
-- Node.js 22+ 
+- Node.js 22+
 - A Telegram Bot Token (from [@BotFather](https://t.me/botfather))
 - A Neon database account (free tier available at [neon.tech](https://neon.tech))
 
@@ -67,9 +67,11 @@ npm run dev
 ## Bot Commands
 
 ### User Commands
+
 - `/start` - Begin CAPTCHA verification process
 
 ### Admin Commands
+
 - `/stats` - View bot statistics (total users, verified users, blocked messages)
 - `/reset_user <user_id>` - Reset a user's verification status (reply to message or provide user ID)
 
