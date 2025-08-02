@@ -214,7 +214,7 @@ bot.command('stats', async (ctx) => {
     .where(
       and(
         eq(messageLogs.deleted, true),
-        sql`${messageLogs.createdAt} > datetime('now', '-24 hours')`
+        sql`${messageLogs.createdAt} > NOW() - INTERVAL '24 hours'`
       )
     );
 
